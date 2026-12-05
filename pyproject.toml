@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "45l-credit-check"
+version = "0.1.0"
+description = "Offline checker for synthetic IRC section 45L credit worksheets and ENERGY STAR program versions."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+keywords = ["section-45l", "form-8908", "energy-star", "tax-credit", "csv", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+45l-credit-check = "credit_45l_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/45l-credit-check"
+Repository = "https://github.com/bde-labs/45l-credit-check"
+Issues = "https://github.com/bde-labs/45l-credit-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["credit_45l_check*"]
+
+[tool.setuptools.package-data]
+credit_45l_check = ["version_table.json"]

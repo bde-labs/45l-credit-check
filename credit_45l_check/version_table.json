@@ -1,0 +1,460 @@
+{
+  "source_url": "https://www.energystar.gov/about/federal-tax-credits/ss-45l-tax-credit-home-builders",
+  "fetched_on": "2026-11-28",
+  "years": {
+    "2023": [
+      {
+        "states": [
+          "AL",
+          "AK",
+          "AZ",
+          "AR",
+          "CO",
+          "CT",
+          "DE",
+          "DC",
+          "GA",
+          "ID",
+          "IL",
+          "IN",
+          "IA",
+          "KS",
+          "KY",
+          "LA",
+          "ME",
+          "MD",
+          "MA",
+          "MI",
+          "MN",
+          "MS",
+          "MO",
+          "MT",
+          "NE",
+          "NV",
+          "NH",
+          "NJ",
+          "NM",
+          "NY",
+          "NC",
+          "ND",
+          "OH",
+          "OK",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VT",
+          "VA",
+          "WV",
+          "WI",
+          "WY"
+        ],
+        "single": [
+          "SFNH National v3.1"
+        ],
+        "manufactured": [
+          "MH National v2"
+        ],
+        "multifamily": [
+          "MFNC National v1.1"
+        ]
+      },
+      {
+        "states": [
+          "CA"
+        ],
+        "single": [
+          "SFNH California v3.3"
+        ],
+        "manufactured": [
+          "MH National v2"
+        ],
+        "multifamily": [
+          "MFNC California v1.3"
+        ]
+      },
+      {
+        "states": [
+          "FL"
+        ],
+        "single": [
+          "SFNH Florida v3.1",
+          "SFNH National v3.1"
+        ],
+        "manufactured": [
+          "MH National v2"
+        ],
+        "multifamily": [
+          "MFNC National v1.1"
+        ]
+      },
+      {
+        "states": [
+          "HI"
+        ],
+        "single": [
+          "SFNH Pacific v3"
+        ],
+        "manufactured": [
+          "MH National v2"
+        ],
+        "multifamily": [
+          "MFNC National v1.1"
+        ]
+      },
+      {
+        "states": [
+          "OR",
+          "WA"
+        ],
+        "single": [
+          "SFNH Oregon and Washington v3.2",
+          "SFNH National v3.2"
+        ],
+        "manufactured": [
+          "MH National v2"
+        ],
+        "multifamily": [
+          "MFNC Oregon and Washington v1.2",
+          "MFNC National v1.2"
+        ]
+      }
+    ],
+    "2024": [
+      {
+        "states": [
+          "AL",
+          "AK",
+          "AZ",
+          "AR",
+          "CO",
+          "CT",
+          "DE",
+          "DC",
+          "GA",
+          "ID",
+          "IL",
+          "IN",
+          "IA",
+          "KS",
+          "KY",
+          "LA",
+          "ME",
+          "MD",
+          "MA",
+          "MI",
+          "MN",
+          "MS",
+          "MO",
+          "MT",
+          "NE",
+          "NV",
+          "NH",
+          "NJ",
+          "NM",
+          "NY",
+          "NC",
+          "ND",
+          "OH",
+          "OK",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VT",
+          "VA",
+          "WV",
+          "WI",
+          "WY"
+        ],
+        "single": [
+          "SFNH National v3.1"
+        ],
+        "manufactured": [
+          "MH National v2"
+        ],
+        "multifamily": [
+          "MFNC National v1.1"
+        ]
+      },
+      {
+        "states": [
+          "CA"
+        ],
+        "single": [
+          "SFNH California v3.3"
+        ],
+        "manufactured": [
+          "MH National v2"
+        ],
+        "multifamily": [
+          "MFNC California v1.3"
+        ]
+      },
+      {
+        "states": [
+          "FL"
+        ],
+        "single": [
+          "SFNH Florida v3.1",
+          "SFNH National v3.1"
+        ],
+        "manufactured": [
+          "MH National v2"
+        ],
+        "multifamily": [
+          "MFNC National v1.1"
+        ]
+      },
+      {
+        "states": [
+          "HI"
+        ],
+        "single": [
+          "SFNH Pacific v3"
+        ],
+        "manufactured": [
+          "MH National v2"
+        ],
+        "multifamily": [
+          "MFNC National v1.1"
+        ]
+      },
+      {
+        "states": [
+          "OR",
+          "WA"
+        ],
+        "single": [
+          "SFNH Oregon and Washington v3.2",
+          "SFNH National v3.2"
+        ],
+        "manufactured": [
+          "MH National v2"
+        ],
+        "multifamily": [
+          "MFNC Oregon and Washington v1.2",
+          "MFNC National v1.2"
+        ]
+      }
+    ],
+    "2025": [
+      {
+        "states": [
+          "AL",
+          "AK",
+          "AZ",
+          "AR",
+          "CO",
+          "CT",
+          "DE",
+          "DC",
+          "FL",
+          "GA",
+          "ID",
+          "IL",
+          "IN",
+          "IA",
+          "KS",
+          "KY",
+          "LA",
+          "ME",
+          "MD",
+          "MA",
+          "MI",
+          "MN",
+          "MS",
+          "MO",
+          "MT",
+          "NE",
+          "NV",
+          "NH",
+          "NJ",
+          "NM",
+          "NY",
+          "NC",
+          "ND",
+          "OH",
+          "OK",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VT",
+          "VA",
+          "WV",
+          "WI",
+          "WY"
+        ],
+        "single": [
+          "SFNH National v3.2"
+        ],
+        "manufactured": [
+          "MH National v2"
+        ],
+        "multifamily": [
+          "MFNC National v1.1"
+        ]
+      },
+      {
+        "states": [
+          "CA"
+        ],
+        "single": [
+          "SFNH California v3.3"
+        ],
+        "manufactured": [
+          "MH National v2"
+        ],
+        "multifamily": [
+          "MFNC California v1.3"
+        ]
+      },
+      {
+        "states": [
+          "HI"
+        ],
+        "single": [
+          "SFNH Pacific v3"
+        ],
+        "manufactured": [
+          "MH National v2"
+        ],
+        "multifamily": [
+          "MFNC National v1.1"
+        ]
+      },
+      {
+        "states": [
+          "OR",
+          "WA"
+        ],
+        "single": [
+          "SFNH National v3.2"
+        ],
+        "manufactured": [
+          "MH National v2"
+        ],
+        "multifamily": [
+          "MFNC Oregon and Washington v1.2",
+          "MFNC National v1.2"
+        ]
+      }
+    ],
+    "2026": [
+      {
+        "states": [
+          "AL",
+          "AK",
+          "AZ",
+          "AR",
+          "CO",
+          "CT",
+          "DE",
+          "DC",
+          "FL",
+          "GA",
+          "ID",
+          "IL",
+          "IN",
+          "IA",
+          "KS",
+          "KY",
+          "LA",
+          "ME",
+          "MD",
+          "MA",
+          "MI",
+          "MN",
+          "MS",
+          "MO",
+          "MT",
+          "NE",
+          "NV",
+          "NH",
+          "NJ",
+          "NM",
+          "NY",
+          "NC",
+          "ND",
+          "OH",
+          "OK",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VT",
+          "VA",
+          "WV",
+          "WI",
+          "WY"
+        ],
+        "single": [
+          "SFNH National v3.2"
+        ],
+        "manufactured": [
+          "MH National v3"
+        ],
+        "multifamily": [
+          "MFNC National v1.1"
+        ]
+      },
+      {
+        "states": [
+          "CA"
+        ],
+        "single": [
+          "SFNH California v3.4"
+        ],
+        "manufactured": [
+          "MH National v3"
+        ],
+        "multifamily": [
+          "MFNC California v1.3"
+        ]
+      },
+      {
+        "states": [
+          "HI"
+        ],
+        "single": [
+          "SFNH Pacific v3.2"
+        ],
+        "manufactured": [
+          "MH National v3"
+        ],
+        "multifamily": [
+          "MFNC National v1.1"
+        ]
+      },
+      {
+        "states": [
+          "OR",
+          "WA"
+        ],
+        "single": [
+          "SFNH National v3.2"
+        ],
+        "manufactured": [
+          "MH National v3"
+        ],
+        "multifamily": [
+          "MFNC Oregon and Washington v1.2",
+          "MFNC National v1.2"
+        ]
+      }
+    ]
+  }
+}
