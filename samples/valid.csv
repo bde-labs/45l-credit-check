@@ -1,0 +1,9 @@
+home_id,type,state,acquired,certified_on,program,doe,prevailing_wage,stated_line
+H-001,single,TX,2025-03-01,2025-02-15,SFNH National v3.2,no,na,1
+H-002,single,CA,2026-06-30,2026-06-15,SFNH California v3.4,DOE Efficient New Homes,na,2
+H-003,manufactured,HI,2026-01-15,2026-01-15,MH v3,no,no,1
+H-004,multifamily,WA,2023-01-01,2022-12-20,MFNC Oregon and Washington v1.2,no,yes,3
+H-005,multifamily,CA,2024-05-10,2024-05-01,MFNC California v1.3,DOE Zero Energy Ready Home,yes,4
+H-006,multifamily,FL,2024-08-20,2024-08-01,MFNC National v1.1,no,no,5
+H-007,multifamily,TX,2025-09-01,2025-08-25,MFNC National v1.1,yes,no,6
+H-008,single,FL,2024-04-01,2024-03-20,SFNH Florida v.3.1,no,na,

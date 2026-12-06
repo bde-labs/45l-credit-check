@@ -1,0 +1,10 @@
+home_id,type,state,acquired,certified_on,program,doe,prevailing_wage,stated_line
+F-001,single,TX,2022-12-31,2022-12-15,SFNH National v3.1,no,na,1
+F-002,single,TX,2026-07-01,2026-06-15,SFNH National v3.2,no,na,1
+F-003,single,TX,2025-05-01,2025-05-02,SFNH National v3.2,no,na,1
+F-004,single,TX,2025-03-01,2025-02-15,SFNH National v3.1,no,na,1
+F-005,single,CA,2026-03-01,2026-02-15,SFNH California v3.3,no,na,1
+F-006,single,HI,2026-03-01,2026-02-15,SFNH Pacific v3,no,na,1
+F-007,manufactured,TX,2026-03-01,2026-02-15,MH v2,no,na,1
+F-008,single,TX,2025-03-01,2025-02-15,SFNH National v3.2,no,na,2
+F-009,multifamily,TX,2025-03-01,2025-02-15,MFNC National v1.1,no,na,5
